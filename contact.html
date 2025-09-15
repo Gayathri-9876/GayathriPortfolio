@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="gayathri Portfolio">
+    <meta name="description"content="My portfolio.">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="CSS/demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="port">Gayathri</h1>
+        <i class='bx  bx-menu' id="menu-icon"></i>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html">projects</a>
+            <!-- <a href="#portfolio">Portfolio</a> -->
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section class="contact">
+        <div class="cc">
+            <h1><span>Let's connect</span> </h1><br>
+
+            <p>Excited to discuss opportunities, projects, or collaborations. Have an idea or just exploring? Let's
+                connect!.</p><br><br>
+            <div class="ccc"><i class='bx  bx-envelope' style="font-size:30px"></i>
+                <a href="mailto:gayathrimurugan.200320@gmail.com">
+                    <h4> Drop me a mail anytime</h4>
+                </a>
+                <p>gayathrimurugan.200320@gmail.com</p>
+            </div><br>
+            <div class="ccc">
+                <i class='bx  bx-map' style="font-size:24px;"></i>
+                <a href="https://www.google.com/maps/place/Kanniyakumari,+Tamil+Nadu/@8.086402,77.5458705,15z/data=!3m1!4b1!4m6!3m5!1s0x3b04ed3d2a087861:0x1e790e896aeffaa0!8m2!3d8.0843512!4d77.5495019!16zL20vMDF0eG1s?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D"
+                    target="_blank">
+                    <h4>Location</h4>
+                </a>
+                <p>Tamilnadu,India</p>
+
+            </div><br>
+            <div class="ccc">
+                <i class="fa-brands fa-linkedin" style="font-size:28px; color:#0A66C2;"></i>
+                <a href="https://www.linkedin.com/in/gayathri2024/" target="_blank">
+                    <h4>Connect professionally</h4>
+                </a>
+                <p>Linkedin</p>
+            </div>
+        </div>
+        <div class="cc2">
+            <h3 style="text-align:center">Send a Message <i class='bx  bx-send'></i> </h3><br>
+            <p style="text-align:center">I typically respond within 24 hours</p><br>
+            <form>
+                <label for="name">Full Name </label>
+                <input type="text" name="name" id="name" placeholder="Your name" required>
+                <span id="nameerror" style="color:red; background-color:transparent"></span><br><br>
+
+                <label for="email">Email Address </label>
+                <input type="email" name="email" id="email" placeholder="your@gmail.com" required>
+                <span id="emailerror" style="color:red; background-color:transparent"></span><br><br>
+
+                <label for="sub">Subject</label>
+                <input type="text" name="sub" id="sub" placeholder="What's this about" required>
+                <span id="suberror" style="color:red; background-color:transparent"></span><br><br>
+
+                <label for="msg">Message </label>
+                <input type="text" name="msg" id="msg" placeholder="Tell me about your project......" required>
+                <span id="msgerror" style="color:red; background-color:transparent"></span><br><br>
+
+
+                <input type="submit" value="Send message" id="vv" onclick="validate()">
+            </form>
+        </div>
+    </section>
+    <footer>
+        <h3>© 2025 Portfolio Website | All rights reserved</h3>
+    </footer>
+</body>
+<script src="JS/demo.js"></script>
+
+</html>
